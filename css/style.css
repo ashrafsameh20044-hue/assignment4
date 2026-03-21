@@ -29,6 +29,8 @@ border-bottom: 4px solid black;
     z-index: 1;
     margin-left: 10%;
 }
+
+
 .nav__content .logo h1{
     font-family: sans-serif;
 }
@@ -80,6 +82,16 @@ a:hover{
     align-items: flex-start;
     /* display: inline-block; */
 }
+
+@media screen and (max-width:640px) {
+    .parent{
+        width: 40%;
+        display: flex;
+        
+    }
+}
+
+
 .parent .child_1 span{
     background-color: black;
     color: white;

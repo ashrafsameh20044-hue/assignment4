@@ -1,0 +1,10 @@
+@media screen and (max-width:640px) {
+     .nav{
+        display: flex;
+        flex-direction: row;
+        width: 70%;
+     }
+     .nav__links ul{
+        flex-wrap: wrap;
+     }
+}
